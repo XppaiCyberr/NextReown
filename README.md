@@ -1,17 +1,18 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## WalletConnect
+
+This app uses [WalletConnect App SDK](https://docs.walletconnect.network/app-sdk/next/installation) (Reown AppKit) with the Ethers adapter. To connect a wallet and use the app:
+
+1. Create a project at [WalletConnect Dashboard](https://dashboard.walletconnect.com) and copy your **Project ID**.
+2. Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_PROJECT_ID` to your project ID.
+
 ## Getting Started
 
 First, run the development server:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
